@@ -1,4 +1,3 @@
 [Home](Home)
-## Body
 
-### Footer
+[Information](Information)
