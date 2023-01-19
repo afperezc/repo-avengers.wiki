@@ -6,3 +6,5 @@ This is the repository that is used to upload my heroes and misions.
 
 [Click Here](Contact)
 
+[Installs](Installations)
+
